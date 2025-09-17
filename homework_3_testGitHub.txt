@@ -1,0 +1,68 @@
+Test cases for GitHub
+
+id: 1
+Title: Sign up for Github with email.
+Precondition: 
+email: you@gmail.com
+
+Steps to reproduce:
+1. Go to https://github.com/
+2. Click and enter email from precondition
+3. Click button "Sign up for GitHub"
+
+Expected result: 
+The page will switch to registration page https://github.com/signup?source=form-home-signup&user_email.
+
+
+id: 2
+Title: Verify search results for keyword 'car'.
+Precondition: -
+
+Steps to reproduce:
+1. Go to https://github.com/
+2. Click on search field
+3. Enter word "car"
+4. Press 'enter'
+
+Expected result:
+The page will redirect to the search results with word "car".
+
+id: 3
+Title: Sign in to Github with invalid credential.
+Precondition: 
+email: hhh@gmail.co
+password: 123
+
+Steps to reproduce:
+1. Go to https://github.com/
+2. Click on 'Sign in' button
+3. Enter email from precondition
+4. Enter password from precondition
+5. Click on 'Sign in' button
+
+Expected result:
+Warning will appear with "Incorrect username or password".
+
+id: 4
+Title: Check that the page scrolls to the footer and contains working links.
+Precondition:
+
+Steps to reproduce:
+1. Go to https://github.com/
+2. Scroll down to the bottom of the page 
+3. Find the 'Support' section.
+4. Click on 'Community Forum'
+
+Expected result:
+The page will redirect to the GitHub Community page.
+
+id: 5
+Title: Verify that the recommended pricing plan is displayed on GitHub Pricing page.
+Precondition:
+
+Steps to reproduce:
+1. Go to https://github.com/
+2. Click on the Pricing link in the header navigation
+
+Expected result: 
+GitHub Pricing page is displayed. The recommended pricing plan is marked.
